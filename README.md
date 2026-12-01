@@ -108,3 +108,8 @@ Implementazione semplice: HTML/CSS/JS statici per GitHub Pages, card narrative e
 - Sa rispondere non solo «che cosa succede?» ma anche «perché è importante per la comunità?»?
 - Sa collegare famiglia e città senza ridurre la scena a «scegli fra due cose opposte»?
 - Test su telefono reale e desktop; prova completa di tutti i bivi, ordine degli eventi, feedback, ripartenza.
+
+
+## Riuso in altri progetti
+
+[Inventario dei componenti riutilizzabili](docs/COMPONENTI-RIUTILIZZABILI.md): API, funzioni, applicazioni, dipendenze e limiti.
